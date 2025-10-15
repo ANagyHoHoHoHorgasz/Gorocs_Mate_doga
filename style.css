@@ -16,12 +16,25 @@ a{
     text-decoration: none;
 }
 
-article{
-    background-color: rgb(226, 226, 226);
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-area: ar;
+.Benz{
+    grid-area: b;
+    margin: 10px;
+    width: 20vw;
+    border: 1px solid rgb(105, 105, 105);
+    padding: 5px;
 }
+.Ford{
+    grid-area: fo;
+    margin: 10px;
+    width: 20vw;
+    border: 1px solid rgb(105, 105, 105);
+    padding: 5px;
+}
+
+h2{
+    background-color: rgb(166, 167, 167);
+}
+
 
 aside{
     display: grid;
@@ -34,30 +47,34 @@ header{
 }
 main{
     grid-area: m;
-    background-color: red;
-    padding: 10px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-areas: 
     "ar ar as";
 }
 img{
-    max-width: 50%;
+    width: 100%;
+    max-width: 80%;
+    border: 1px solid rgb(105, 105, 105);
+    padding: 5px;
+    margin: 5px;
 }
 
 body{
     margin: auto;
     max-width: 1000px;
+    
+}
+article{
+    grid-area: ar;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     grid-template-areas: 
-    "h h h"
-    "n n n"
-    "m m m"
-    "f f f";
+    "b fo";
 }
 footer{
     grid-area: f;
     text-align: center;
     background-color: blueviolet;
+    padding: 5px;
 }
